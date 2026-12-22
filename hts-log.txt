@@ -1,0 +1,28 @@
+HTTrack3.52-0 launched on Tue, 22 Dec 2026 23:30:07 at https://www.bio-conferences.org/articles/bioconf/abs/2026/67/contents/contents.html +*.png +*.gif +*.jpg +*.jpeg +*.webp +*.avif +*.svg +*.css +*.js +*.woff2 +*.woff +*.ttf +*.otf +*.mp4 +*.webm -ad.doubleclick.net/* -mime:application/foobar
+(winhttrack -qwr4C2%Ps2u1%s%uN0%I0p3DaK0m5000000,0H0%kf2%f#f -F "Mozilla/5.0 (compatible; HTTrack/3.x; +https://www.httrack.com/)" -%F "<!-- Mirrored from {url} by HTTrack Website Copier/3.x [XR&CO], {date} -->" -%l "ru, en, *" https://www.bio-conferences.org/articles/bioconf/abs/2026/67/contents/contents.html#httrack-bundle=bio-conferences.org -O1 D:\web\site2\site3 +*.png +*.gif +*.jpg +*.jpeg +*.webp +*.avif +*.svg +*.css +*.js +*.woff2 +*.woff +*.ttf +*.otf +*.mp4 +*.webm -ad.doubleclick.net/* -mime:application/foobar )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+23:31:35	Warning: 	File not parsed, looks like binary: https://www.bio-conferences.org/p/jquery.php/ui/1.12.0/themes/base/images/ui-icons_444444_256x240.png
+23:31:35	Warning: 	File not parsed, looks like binary: https://www.bio-conferences.org/p/jquery.php/ui/1.12.0/themes/base/images/ui-icons_777777_256x240.png
+23:31:35	Warning: 	File not parsed, looks like binary: https://www.bio-conferences.org/p/jquery.php/ui/1.12.0/themes/base/images/ui-icons_555555_256x240.png
+23:31:35	Warning: 	File not parsed, looks like binary: https://www.bio-conferences.org/p/jquery.php/ui/1.12.0/themes/base/images/ui-icons_ffffff_256x240.png
+23:31:35	Warning: 	File not parsed, looks like binary: https://www.bio-conferences.org/p/jquery.php/ui/1.12.0/themes/base/images/ui-icons_777620_256x240.png
+23:31:35	Warning: 	File not parsed, looks like binary: https://www.bio-conferences.org/p/jquery.php/ui/1.12.0/themes/base/images/ui-icons_cc0000_256x240.png
+23:31:35	Error: 	"Not Found" (404) at link https://www.bio-conferences.org/templates/template1/images/input_bg.png (from https://www.bio-conferences.org/templates/template1/css/mod_solr.css?v=7.0.0)
+23:31:35	Error: 	"Not Found" (404) at link https://www.bio-conferences.org/templates/template1/images/ico_search.png (from https://www.bio-conferences.org/templates/template1/css/mod_solr.css?v=7.0.0)
+23:31:35	Error: 	"Not Found" (404) at link https://www.bio-conferences.org/templates/template1/images/shadow.png (from https://www.bio-conferences.org/templates/template1/css/mod_solr.css?v=7.0.0)
+23:31:35	Error: 	"Not Found" (404) at link https://www.bio-conferences.org/interstitial/ (from https://www.bio-conferences.org/tags.js?v=7.0.0)
+23:31:35	Error: 	"File not found" (404) at link https://www.bio-conferences.org/articles/bioconf/abs/2026/67/contents/chrome-extension://oojibhnkahnabembdeoicblilpbfmnhg/icon.0024de64.png (from https://www.bio-conferences.org/tags.js?v=7.0.0)
+23:31:36	Error: 	"Not Found" (404) at link https://www.bio-conferences.org/js/ (from https://www.bio-conferences.org/tags.js?v=7.0.0)
+23:31:37	Error: 	"Not Found" (404) at link https://www.bio-conferences.org/templates/template1/images/warning_header.png (from https://www.bio-conferences.org/templates/template1/css/commun_v3.css?v=7.0.0)
+23:31:37	Error: 	"File not found" (404) at link https://www.bio-conferences.org/articles/bioconf/abs/2026/67/contents/-hd.jpg (from https://www.bio-conferences.org/templates/template1/js/script.js?v=7.0.0)
+23:31:37	Error: 	"Not Found" (404) at link https://www.bio-conferences.org/chrome-extension://oojibhnkahnabembdeoicblilpbfmnhg/icon.0024de64.png (from https://www.bio-conferences.org/tags.js)
+23:31:37	Error: 	"Not Found" (404) at link https://www.bio-conferences.org/templates/template1/images/source/icons/index.svg (from https://www.bio-conferences.org/templates/template1/images/source/icons/ico_cart.svg)
+
+HTTrack Website Copier/3.52-0 mirror complete in 1 minutes 30 seconds : 149 links scanned, 138 files written (1831801 bytes overall) [1336164 bytes received at 14846 bytes/sec], 810146 bytes transferred using HTTP compression in 33 files, ratio 29%
+(10 errors, 6 warnings, 0 messages)
+(Some links above the start directory were not mirrored. Pass -B (--can-go-up-and-down) to mirror them.)
