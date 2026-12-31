@@ -38,4 +38,21 @@ var articlesData = {
     //     text: `Аннотация статьи...`,
     //     mail: 'author@example.com',
     // },
+     1: {
+        title: `Personalized medicine and biomedical technologies as a factor in increasing the effectiveness of prevention and treatment of chronic diseases`,
+        doi: `010012`,
+        authors: [
+            ['Abdirashid Mirzakhmedov', 1, true],
+            ['Khurshid Mirzakhmedov', 2, false],
+            ['Igor Totrov', 3, false],
+        ],
+        university: [
+            `Namangan Institute of Engineering and Technology, Kasansay Street, 7, Namangan, 160115, Republic of Uzbekistan`,
+            `Namangan State University, 161, Boburshokh Street, Namangan, 160107, Republic of Uzbekistan`,
+            `North Ossetian State Medical Academy`,
+        ],
+        text: `Chronic non-communicable diseases, including cardiovascular diseases, diabetes mellitus, oncological diseases, and chronic respiratory diseases, account for over 70% of global mortality and represent a significant burden on healthcare systems worldwide. Traditional approaches to prevention and treatment, based on average protocols,demonstrate limited effectiveness due to substantial interindividual variability in disease pathogenesis, drug metabolism, and treatment response. In this context, personalized medicine, leveraging advances in biomedical technologies, offers a paradigm shift toward tailored healthcare strategies, making it essential to analyze the role of these approaches in increasing the effectiveness of prevention and treatment of chronic diseases and to evaluate their clinical and economic outcomes. A comprehensive analysis of scientific literature and clinical data was conducted, focusing on genomic and proteomic technologies, biomarker discovery, pharmacogenomics, artificial intelligence applications, and digital health monitoring systems, with evaluation of the impact of personalized approaches on diagnostic accuracy, treatment efficacy, adverse drug reaction prevention, and healthcare cost optimization across major chronic disease categories.`,
+        mail: '',
+    },
+    
 };
