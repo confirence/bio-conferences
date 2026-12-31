@@ -16,11 +16,22 @@ article/bioconf/274/
   inject.js                     — вставляет статьи из data.js в contents.html
   article.html                  — страница статьи: article.html?doi=<doi>
   pdf/                          — PDF-файлы: bioconf_icbae2026_<doi>.pdf
-www.bio-conferences.org/        — исходный дамп HTTrack (ассеты сайта + оригинальное оглавление)
+www.bio-conferences.org/        — дамп HTTrack (ассеты сайта + оригинальное оглавление) + ассеты
+                                страницы статьи (com_article.css, article.js, bookmarking и т.д.)
+example.html                    — сохранённый body оригинальной страницы статьи (эталон разметки)
 hts-cache/, hts-log.txt, ...    — служебные файлы HTTrack (не трогать)
 ```
 
-`contents.html` и `article.html` подгружают стили/скрипты из `www.bio-conferences.org/...` (тот же дамп), поэтому работают офлайн.
+`contents.html` и `article.html` подгружают стили/скрипты из `www.bio-conferences.org/...`, поэтому работают офлайн.
+
+### Страница статьи `article.html`
+
+Сверстана по оригинальной странице статьи сайта (эталон — `example.html`): шапка-таблица (Issue / Article Number / Number of page(s) / Section / DOI / Published online), заголовок, авторы с аффилиациями и `*` у corresponding, аннотация, копирайт и блок лицензии CC-BY, правый сайдбар (Table of Contents + Previous/Next, Article contents: Abstract / PDF / References, Services, Related Articles, Bookmarking, Reader's services).
+
+Из `data.js` подставляются: `title`, `doi` (номер статьи, DOI `10.1051/bioconf/2026274<doi>`, PDF, ссылки), `authors`, `university`, `text`, `mail`, `date`, `pages`, `section`, `pdf`.
+
+- «Previous article» / «Next article» и «Related Articles» строятся из соседних записей `data.js`.
+- Метрики (внешний сервис EDP) не подключены — блока Metrics на странице нет.
 
 ## Как добавить статью
 
@@ -59,7 +70,9 @@ var articlesData = {
 | `university` | список аффилиаций на странице статьи |
 | `text` | аннотация на странице статьи |
 | `mail` | `mailto:` на странице статьи |
-| `date` | строка «Published online: …» |
+| `date` | строка «Published online: …» в шапке |
+| `pages` | «Number of page(s)» в шапке |
+| `section` | «Section» в шапке |
 | `pdf` | файл в `pdf/` (по умолчанию `bioconf_icbae2026_<doi>.pdf`) |
 
 PDF кладите в `article/bioconf/274/pdf/` с именем `bioconf_icbae2026_<doi>.pdf`.
