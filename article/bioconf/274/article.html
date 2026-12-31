@@ -503,8 +503,15 @@ eISSN: 2117-4458
         }
         var affEl = document.querySelector('p.aff');
         if (affEl && data.university && data.university.length) {
-          affEl.innerHTML = data.university.map(function (name, i) {
-            return '<sup>' + (i + 1) + '</sup> ' + name + ' <br>';
+          // одинаковые подряд аффилиации склеиваем: "1,2 North Ossetian State Medical Academy"
+          var groups = [];
+          data.university.forEach(function (name, i) {
+            var last = groups[groups.length - 1];
+            if (last && last.name === name) last.nums.push(i + 1);
+            else groups.push({ name: name, nums: [i + 1] });
+          });
+          affEl.innerHTML = groups.map(function (g) {
+            return '<sup>' + g.nums.join(',') + '</sup> ' + g.name + ' <br>';
           }).join('');
         }
         var correspEl = document.querySelector('p.corresp');
